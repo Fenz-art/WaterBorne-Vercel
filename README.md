@@ -383,3 +383,26 @@ For issues or questions, please open an issue in the repository.
 ## License
 
 MIT
+
+Read this for sample Auth__
+
+
+
+ You need authToken to verify credentials for uploading csv
+ Kush: authToken :eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MDY2OTYwNTQ1YWFiZGM4MjBlMGIzOCJ9.LYyZcTAJ-aRGb95r6QviuAfPuloeeDE90eBZjRlC5x8
+: paste this as key and value in devtools (inspect) application/local storage
+
+
+ I will provide you with test user
+ {
+  "_id": {
+    "$oid": "69066960545aabdc820e0b38"
+  },
+  "username": "Kush",
+  "email": "Kush@gmail.com",
+  "password": "$2b$10$iuBx1Jy0uwUBzdoch2Sw9.bfdjYcYwL1b4O3USNTiiWAjW1BYUdHC",
+  "createdAt": {
+    "$date": "2025-11-01T20:11:12.811Z"
+  },
+  "__v": 0
+}
